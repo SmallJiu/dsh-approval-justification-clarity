@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Approval justification clarity",
+    "description": "Guides the model to write sandbox-escalation approval justifications that cover what it was doing before the call, why this tool and wider access are needed, and what will happen after approval. For plugin_manager, whose approval text is fixed by DSH rather than written by the model, it uses one extra call to the current session model to rewrite the displayed text into the same three-part form before the approval card appears; if rewriting fails or times out, the original text is shown. Other approval prompts are unaffected. The plugin adds no events and rewrites no audit data; model-written justifications still enter tool arguments and the existing approval audit reason."
+  }
+}

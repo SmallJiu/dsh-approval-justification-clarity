@@ -1,0 +1,35 @@
+{
+  "name": "@small_jiu/dsh-approval-justification-clarity",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guides model-written approval justifications and rewrites plugin_manager's fixed approval text into a three-part explanation before the approval card is shown.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SmallJiu/dsh-approval-justification-clarity.git"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.1.7-rc.2 <1.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
