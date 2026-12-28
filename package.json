@@ -1,7 +1,7 @@
 {
   "name": "@small_jiu/dsh-approval-justification-clarity",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "description": "Guides model-written approval justifications and rewrites plugin_manager's fixed approval text into a three-part explanation before the approval card is shown.",
   "type": "module",
   "license": "MIT",
